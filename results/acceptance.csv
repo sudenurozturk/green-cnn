@@ -1,0 +1,3 @@
+model,test_mae,ratio_to_best,koşul1 (≤1.15·best),koşul2 (≤0.6·mean),acceptable,project_kg_co2
+Own CNN 128px (ablation),1.033798288140032,0.8670737033325453,✓,✓,True,0.0006576871264693
+Own CNN 96px (final),1.2920536465115018,1.083679237078885,✓,✓,True,0.000523961640243

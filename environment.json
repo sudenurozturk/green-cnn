@@ -1,0 +1,16 @@
+{
+  "python": "3.12.7",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch": "2.5.1+cu121",
+  "cuda": "12.1",
+  "cudnn": 90100,
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "numpy": "1.26.4",
+  "pandas": "3.0.6",
+  "scipy": "1.13.1",
+  "matplotlib": "3.9.2",
+  "tifffile": "2023.4.12",
+  "codecarbon": "3.3.2",
+  "seed": 42,
+  "torchvision": "0.20.1+cu121"
+}

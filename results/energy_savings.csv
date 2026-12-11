@@ -1,0 +1,7 @@
+teknik,tür,kazanç_kwh,kazanç_%,bedel,kazanç_kg_co2
+Çözünürlük 128→96 px (eğitim),ölçülen,0.0001620927932764,0.3318629534106643,test MAE 1.034 → 1.292,7.530831175621544e-05
+Çözünürlük 128→96 px (çıkarım /1000),ölçülen,5.07055248147205e-07,0.4108333899400448,MACs ×0.5625,2.3557786828919144e-07
+Mixed precision (epoch başına),ölçülen,7.413460055272437e-06,0.2829635991563999,val MAE 3.279 (kapalı) vs 1.236 (açık),3.444293541679574e-06
+Early stopping (≤40 epoch yerine),tahmin,0.0011495549014450919,0.2527263290548202,yok (en iyi val ağırlıkları saklanır),0.0005340832072113897
+LR araması %25 alt küme,tahmin,0.0016785873081531883,0.75,LR seçimi daha gürültülü olabilir,0.0007798716633679714
+Önbellek (TIF'leri bir kez okumak),tahmin,0.06389382984953272,0.9918019347434006,"439,128 görüntü okuması yerine 3.600",0.029685073348092905

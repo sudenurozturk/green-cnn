@@ -1,0 +1,12 @@
+# Install PyTorch with CUDA first (original run: torch 2.5.1 + CUDA 12.1):
+#   pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cu121
+torch>=2.2
+torchvision>=0.17
+numpy>=1.26
+pandas>=2.1
+scipy>=1.11
+matplotlib>=3.8
+tifffile>=2023.7
+codecarbon>=2.3
+jupyter
+# Exact versions of the original run: requirements-lock.txt

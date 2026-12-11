@@ -1,0 +1,12 @@
+{
+  "cpu_model": "12th Gen Intel(R) Core(TM) i7-12700H",
+  "gpu_model": "1 x NVIDIA GeForce RTX 3060 Laptop GPU",
+  "os": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.7",
+  "codecarbon": "3.3.2",
+  "tracking_mode": "process",
+  "country": "Turkey (TUR)",
+  "carbon_intensity_g_per_kwh": "464.6",
+  "pue": "1.0",
+  "location": "yerel bilgisayar (diz\u00fcst\u00fc)"
+}
